@@ -6,4 +6,4 @@ clasificación: 20 equipos
 jornada 15: 17 partidos
 onces: 10 partidos, 8 con once
 noticias: 24
-OK 2026-11-29T02:03:44Z secciones: bajas, clasificacion, jornada, noticias, mvps
+OK 2026-11-29T08:49:13Z secciones: bajas, clasificacion, jornada, noticias, mvps
