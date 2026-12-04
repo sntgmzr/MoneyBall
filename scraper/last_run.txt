@@ -1,9 +1,9 @@
 mercado: 665 jugadores
 puntos: 629 jugadores
-bajas: 82 lesionados/dudas, 3 sancionados
+bajas: 83 lesionados/dudas, 3 sancionados
 jugadores: 286 principales, 379 extra
 clasificación: 20 equipos
 jornada 15: 10 partidos
 onces: 10 partidos, 10 con once
 noticias: 24
-OK 2026-12-03T15:52:18Z secciones: bajas, clasificacion, jornada, noticias, mvps
+OK 2026-12-04T02:00:23Z secciones: bajas, clasificacion, jornada, noticias, mvps
