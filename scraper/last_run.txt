@@ -6,4 +6,4 @@ clasificación: 20 equipos
 jornada 17: 10 partidos
 onces: 10 partidos, 10 con once
 noticias: 24
-OK 2026-12-16T12:27:25Z secciones: bajas, clasificacion, jornada, noticias, mvps
+OK 2026-12-16T21:43:33Z secciones: bajas, clasificacion, jornada, noticias, mvps
