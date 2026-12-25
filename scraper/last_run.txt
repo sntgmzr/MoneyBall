@@ -6,4 +6,4 @@ clasificación: 20 equipos
 jornada 18: 10 partidos
 onces: 10 partidos, 10 con once
 noticias: 24
-OK 2026-12-24T19:31:05Z secciones: bajas, clasificacion, jornada, noticias, mvps
+OK 2026-12-25T01:19:35Z secciones: bajas, clasificacion, jornada, noticias, mvps
